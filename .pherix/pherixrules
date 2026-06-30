@@ -1,0 +1,27 @@
+# PHERIX Rules
+
+## Tech Stack
+- Runtime: Node.js (latest LTS)
+- Backend: Express.js with TypeScript
+- Frontend: React 19+ with TypeScript, Vite
+- Database: MongoDB with Mongoose ODM
+- Auth: JWT + bcrypt
+- State: TanStack Query v5 (server state), Zustand (client state)
+- Styling: Tailwind CSS v3+
+- Validation: Zod
+- Testing: Vitest + React Testing Library (frontend), Jest + Supertest (backend)
+
+## Architecture
+- Monorepo: /server (Express/Node) and /client (React/Vite)
+- RESTful API — follow existing route patterns
+- MVC pattern on backend: routes → controllers → services → models
+- Atomic design on frontend: atoms → molecules → organisms → pages
+
+## Coding Standards
+- TypeScript strict mode everywhere
+- Async/await — never raw Promises or callbacks
+- Named exports preferred over default exports (except React components)
+- Error handling: try/catch in controllers, throw in services
+
+## Custom Instructions
+
